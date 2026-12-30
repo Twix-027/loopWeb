@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Set Piece</title>
+	<style>
+    body {
+		background-image: url("./topLayer.png");
+		background-repeat: no-repeat;
+		background-position: top center;
+		background-size: 100% 1080px;
+		margin: 0px;
+		background-color: #5da29b;
+		overflow-x: clip;
+    }
+
+	.bodiv {
+		width: 100%;
+		max-width: 1280px;
+		margin: 20px auto;
+	}
+
+	.topRow {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		top: 24px;
+	}
+
+	.left-group {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.menu {
+		width: 36px;
+		height: auto;
+	}
+
+	.search {
+		width: 220px;
+		max-width: 45vw;
+		height: auto;
+	}
+
+	.signup {
+		width: 180px;
+		height: auto;
+		display: block;
+	}
+
+    .logo {
+		width: 60%;
+		margin: 25% auto;
+		display: block;
+		height: auto;
+    }
+	
+	@font-face {
+		font-family: "raleway";
+		src: url("./Raleway-Regular.ttf") format("truetype");
+		font-weight: normal;
+		font-style: normal;
+		font-display: swap;
+	}
+	
+	.tekst {
+		font-family: "raleway", sans-serif;
+		color: #ffffff;
+		font-size: 20pt;
+	}
+	
+	.tekst2 {
+		font-family: "raleway", sans-serif;
+		color: #ffffff;
+		font-size: 20pt;
+		margin: 0% 0%;
+	}
+	
+	.slogan {
+		font-family: "raleway", sans-serif;
+		color: #ffffff;
+		font-size: 36pt;
+		margin: -30% auto;
+	}
+	
+	.dng {
+		position: relative;
+		width: 100%;
+		margin: 15% 0%;
+		z-index: 1;
+	}
+	
+	.pic-wrap {
+		position: relative;
+		width: 40%;
+		margin: -10% 60%;
+		z-index: -1;
+	}
+
+	.pic {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
+	.picglic {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: fill;
+		mix-blend-mode: multiply;
+		pointer-events: none;
+		z-index: 0;
+	}
+	
+	.pic2 {
+		position: relative;
+		width: 40%;
+		margin: -30% 60%;
+		z-index: -1;
+	}
+	
+	.pic3 {
+		position: relative;
+		width: 40%;
+		margin: 30% 0%;
+		z-index: 1000;
+	}
+	
+	.icons {
+		position: relative;
+		width: 60%;
+		margin: 30% 0%;
+		z-index: 1;
+		display: block;
+	}
+	
+	.screen-overlay {
+		position: fixed;
+		inset: 0;
+		z-index: 9999;
+		pointer-events: none;
+		mix-blend-mode: screen;
+
+		background-image: url("glitch1.webp");
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: cover;
+		opacity: 1;
+	}
+
+	.end {
+		background: #000000;
+		width: 78vw;
+		margin: auto;
+		padding: 1vw;
+	}
+	
+	.ent {
+		color: #ffffff;
+		font-family: "raleway", sans-serif;
+		font-size: 12pt;
+	}
+	
+	.ntb {
+		width: 10%;
+	}
+	
+	.goout {
+		width: 10%;
+	}
+	
+	</style>
+</head>
+<body>
+	<div class="bodiv">
+		<div class="topRow">
+			<div class="left-group">
+				<img class="menu" src="menu.png" alt="mnu" title="ERR914: Not Signed In" />
+				<img class="search" src="search.png" alt="src" title="Search Engine Offline" />
+			</div>
+			<img class="signup" src="signup.png" alt="sign up" title="I am sorry, {{USER}}. I am afraid, I cannot let you do that." />
+		</div>
+		<img class="logo" src="loop.png" alt="lgo" title="LEAVE" />
+		<p class="tekst" style="width:80%;"> V rukách práve držíte budúcnosť. Už žiadne strácanie času zbytočnými nákupmi, hľadaním spojov, zhasínaním svetiel, otváraním dverí, venčením psa či siahodlhým hľadaním informácií. </p>
+		<div class="pic-wrap" title="DO NOT SEARCH">
+			<img class="pic" src="pic.jpg" alt="loop" title="DO NOT SEARCH" />
+			<img class="picglic" src="ovl.webp" alt="overlay" title="DO NOT SEARCH" />
+		</div>
+		
+		<p class="slogan"> LOOP to zvládne za Vás! </p>
+		<img class="icons" src="icons.png" alt="icons" title="You can do anything, just give us money" />
+		<img class="pic2" src="anim.webp" alt="loop" title="Image data inconsistent. Reloading..." />
+		<p class="tekst2" style="width:60%; margin: -20% 0%;"> Pripojenie: vrchnú časť priložte k hlave, LOOP sa automaticky spáruje s vaším mozgom. <br> Výdrž batérie: doživotná. </p>
+		<img class="pic3" src="shop.png" alt="loop" title="ERR427: Commerce Service Not Responding" />
+		<p class="tekst2" style="width:80%; margin: -20% 0%;"> Upozornenie: dlhodobé spárovanie s technológiou môže viesť k výpadkom pamäte, strate vedomostí, zmenám v správaní, zvýšenej agresivite a strate kognitívnych funkcií. </p>
+		<img class="dng" src="dng.png" alt="disclaimer" title="ERR027: Data Corrupted, Rebuilding from VRAM" />
+		<div class="screen-overlay" aria-hidden="true"></div>
+	</div>
+	<div class="end">
+		<p class="ent"> Sledujte nás na: </p>
+		<a href="https://www.vsmu.sk" class="ent"> www.vsmu.sk </a>
+		<p class="ent"> @dfvsmu a @divadlo_lab </p>
+		<p class="ent"> Divadlo Lab a Divadelnú fakultu VŠMU podporujú: </p>
+		<div class="left-group">
+				<img class="ntb" src="ntb.png" alt="ntb" title="Nadacia Tatra Banka" />
+				<img class="goout" src="goout.png" alt="got" title="Go Out" />
+				<br>
+			</div>
+
+	</div>
+</body>
+</html>
